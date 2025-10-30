@@ -1,0 +1,52 @@
+body {
+    align-content: center;
+    background-color: rgb(58, 9, 9);
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 100px
+}
+
+
+h1 {
+    color: white;
+    align-content: center;
+    font-size: 50px;
+}
+
+.ex{
+    border: solid 10px rgb(5, 148, 12) ;
+    background-color:rgb(5, 148, 12);
+    border-radius: 10px;
+    font-style: italic;
+    font-size: 25px;
+}
+
+
+p {
+    color: white;
+    font-size: 25px;
+}
+
+
+.p2 {
+    float: right;
+    width: 10%;
+}
+
+.p1 {
+    float: left;
+    width: 90%;
+}
+
+
+img {
+    border: solid white;
+    width: 300px;
+    border-radius: 20px;
+    display: block;
+}
+
+img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgb(255, 72, 72);
+}
