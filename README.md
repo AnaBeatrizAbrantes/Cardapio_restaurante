@@ -4,9 +4,7 @@
 
 ## Sobre o Projeto
 
-Este projeto foi desenvolvido como atividade da disciplina **Laboratório de Programação de Web Sites** e consiste em um cardápio digital estilizado de culinária italiana, utilizando **HTML** para a estrutura e **CSS** para a estilização.
-
-O objetivo principal foi aplicar conceitos de estruturação de páginas web e de estilização visual, criando uma experiência agradável e intuitiva para o usuário.
+Este projeto foi desenvolvido como atividade da disciplina **Laboratório de Programação de WebSites** e consiste em um cardápio digital estilizado de culinária italiana, utilizando **HTML** para a estrutura e **CSS** para a estilização. O objetivo principal foi aplicar conceitos de estruturação de páginas web e de estilização visual, criando uma experiência agradável e intuitiva para o usuário.
 
 ---
 
